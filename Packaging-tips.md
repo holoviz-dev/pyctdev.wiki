@@ -1,3 +1,0 @@
-* Use rules in MANIFEST.in to declare what should be copied into the package, and then in setup.py use `include_package_data=True` to ensure the same stuff actually gets installed. This is usually the simplest way. If you use choose to use `package_data`, you're on you're own...
-
-* If debugging a package build locally, be sure to remove existing `build` and `*.egg-info` folders between builds. Otherwise changes you make may not take effect.
